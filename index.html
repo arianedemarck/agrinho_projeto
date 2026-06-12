@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroEco Tycoon - Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>AgroEco <span>Tycoon</span></h1>
+        <p>Desenvolva uma fazenda forte e 100% sustentável!</p>
+    </header>
+
+    <main class="game-container">
+        <section class="placar">
+            <div class="status-card">
+                <h3>Moedas (Orçamento)</h3>
+                <p id="moedas">R$ 100</p>
+            </div>
+            <div class="status-card">
+                <h3>Sustentabilidade</h3>
+                <p id="sustentabilidade">50%</p>
+            </div>
+        </section>
+
+        <section class="fazenda-area">
+            <div id="campo-cultivo" class="campo">
+                <p>🌱</p>
+                <button id="btn-colher">Colher Safra</button>
+            </div>
+            <p id="mensagem-status">Clique no campo para colher e ganhar moedas!</p>
+        </section>
+
+        <section class="upgrades-container">
+            <h2>Tecnologias e Melhorias</h2>
+            
+            <div class="upgrade-item">
+                <div class="info">
+                    <h4>Controle Biológico (Vespinhas)</h4>
+                    <p>Custo: R$ 50 | +10% Sustentabilidade</p>
+                </div>
+                <button id="btn-upgrade-biologico">Investir</button>
+            </div>
+
+            <div class="upgrade-item">
+                <div class="info">
+                    <h4>Painéis Solares</h4>
+                    <p>Custo: R$ 150 | Gera R$ 5 sozinhos a cada 3s</p>
+                </div>
+                <button id="btn-upgrade-solar">Comprar</button>
+            </div>
+
+            <div class="upgrade-item">
+                <div class="info">
+                    <h4>Defensivo Químico Pesado</h4>
+                    <p>Custo: R$ 30 | Dá R$ 40 na hora, mas limpa -20% de Sustentabilidade</p>
+                </div>
+                <button id="btn-upgrade-quimico" class="btn-perigo">Usar</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Desenvolvido para o Concurso Agro Forte, Futuro Sustentável &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
